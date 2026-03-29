@@ -1,0 +1,10 @@
+# Pretrained / fine-tuned model weights
+*.pth
+
+# Training outputs
+work_dirs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
